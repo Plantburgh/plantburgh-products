@@ -16,7 +16,7 @@
   "ads": {
     "admobLive": true,
     "admobBannerId": "ca-app-pub-2159010138127473/9741145600",
-    "admobRewardedId": "ca-app-pub-2159010138127473/2858549198",
+    "admobRewardedId": "ca-app-pub-2159010138127473/2858549198", "admobBannerIdIos": "ca-app-pub-2159010138127473/9399456131", "admobRewardedIdIos": "ca-app-pub-2159010138127473/8400787973",
     "rewardedPerDay": 1,
     "rewardedPerMonth": 5,
     "rewardedBank": 1

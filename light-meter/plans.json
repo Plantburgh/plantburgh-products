@@ -15,6 +15,6 @@
   },
   "ads": {
     "admobLive": true,
-    "admobBannerId": "ca-app-pub-2159010138127473/2169974435"
+    "admobBannerId": "ca-app-pub-2159010138127473/2169974435", "admobBannerIdIos": "ca-app-pub-2159010138127473/1322791034"
   }
 }
