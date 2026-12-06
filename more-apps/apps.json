@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": "2026-11-26",
+ "updated": "2026-12-06",
  "how": "Shared 'More from Plantburgh' list. Edit this file and push plantburgh-products main: every app that reads it shows the change on next open, no app release. Each app hides its own id. play/appStore/web: a null store means 'coming soon'. icon is relative to this file.",
  "apps": [
   {
@@ -8,7 +8,7 @@
    "name": "Light Meter",
    "icon": "icons/light-meter.png",
    "play": "https://play.google.com/store/apps/details?id=com.plantburgh.lightmeter",
-   "appStore": null,
+   "appStore": "https://apps.apple.com/app/id6842566962",
    "web": null,
    "site": "https://plantburghproducts.com/light-meter",
    "line": {
@@ -26,7 +26,7 @@
    "name": "Plant ID",
    "icon": "icons/plant-id.png",
    "play": "https://play.google.com/store/apps/details?id=com.plantburghproducts.plantid",
-   "appStore": null,
+   "appStore": "https://apps.apple.com/app/id6842478296",
    "web": null,
    "site": "https://plantburghproducts.com/plant-id",
    "line": {
@@ -62,7 +62,7 @@
    "name": "Giganize",
    "icon": "icons/giganize.png",
    "play": "https://play.google.com/store/apps/details?id=com.plantburgh.giganize",
-   "appStore": null,
+   "appStore": "https://apps.apple.com/app/id6842568897",
    "web": null,
    "site": "https://plantburghproducts.com/giganize",
    "line": {
@@ -80,7 +80,7 @@
    "name": "GoalTracker",
    "icon": "icons/goal-tracker.png",
    "play": "https://play.google.com/store/apps/details?id=com.plantburgh.goaltracker",
-   "appStore": null,
+   "appStore": "https://apps.apple.com/app/id6842567731",
    "web": null,
    "site": "https://plantburghproducts.com/goal-tracker",
    "line": {
@@ -98,7 +98,7 @@
    "name": "Swimtime Pal",
    "icon": "icons/swimtime-pal.png",
    "play": "https://play.google.com/store/apps/details?id=com.plantburgh.swimtimepal",
-   "appStore": null,
+   "appStore": "https://apps.apple.com/app/id6842569265",
    "web": null,
    "site": "https://plantburghproducts.com/swimtime-pal",
    "line": {
@@ -116,7 +116,7 @@
    "name": "Flipline",
    "icon": "icons/flipline.png",
    "play": "https://play.google.com/store/apps/details?id=com.plantburgh.flipline",
-   "appStore": null,
+   "appStore": "https://apps.apple.com/app/id6842567934",
    "web": null,
    "site": "https://plantburghproducts.com/flipline",
    "line": {
@@ -170,7 +170,7 @@
    "name": "TourLog",
    "icon": "icons/tourlog.png",
    "play": "https://play.google.com/store/apps/details?id=com.plantburgh.tourlog",
-   "appStore": null,
+   "appStore": "https://apps.apple.com/app/id6842566116",
    "web": null,
    "site": "https://plantburghproducts.com/tourlog",
    "line": {
@@ -181,6 +181,24 @@
     "tl": "I-record ang walkthrough kasama ang kliyente at kunin ang transcript kung sino ang nagsabi ng ano, sa telepono mo.",
     "vi": "Ghi âm buổi đi khảo sát cùng khách và nhận bản chép lời ghi rõ ai nói gì, ngay trên điện thoại.",
     "ar": "سجّل جولات المعاينة مع العملاء واحصل على نص مكتوب يبيّن من قال ماذا، على هاتفك."
+   }
+  },
+  {
+   "id": "replicost",
+   "name": "Replicost",
+   "icon": "icons/replicost.png",
+   "play": "https://play.google.com/store/apps/details?id=com.replicost.replicost",
+   "appStore": "https://apps.apple.com/app/id6842568361",
+   "web": null,
+   "site": "https://plantburghproducts.com/replicost",
+   "line": {
+    "en": "Price a job from sourced material and labor costs before you quote it.",
+    "es": "Calcula el precio de un trabajo con costos reales de materiales y mano de obra antes de cotizar.",
+    "fr": "Chiffrez un chantier à partir de coûts de matériaux et de main-d’œuvre sourcés avant de faire votre devis.",
+    "zh": "报价之前，用有来源的材料和人工成本为一项工作定价。",
+    "tl": "Presyuhan ang trabaho mula sa may-pinagkunang gastos sa materyales at paggawa bago ka mag-quote.",
+    "vi": "Định giá một công việc từ chi phí vật liệu và nhân công có nguồn rõ ràng trước khi báo giá.",
+    "ar": "سعّر العمل من تكاليف مواد وعمالة موثّقة المصدر قبل أن تقدّم عرضك."
    }
   },
   {
