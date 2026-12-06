@@ -218,6 +218,24 @@
     "vi": "Bạn thực sự còn bao nhiêu thời gian nghỉ đêm khi quá cảnh, và gần khách sạn có gì.",
     "ar": "كم تبقّى لك فعلًا من الليل في التوقف، وما القريب من الفندق."
    }
+  },
+  {
+   "id": "groundplan",
+   "name": "Groundplan",
+   "icon": "icons/groundplan.png",
+   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.groundplan",
+   "appStore": null,
+   "web": null,
+   "site": "https://plantburghproducts.com/groundplan",
+   "line": {
+    "en": "Draw your garden from above. Plant spacing, sun and a planting calendar by ZIP.",
+    "es": "Dibuja tu jardín desde arriba. Distancias, sol y calendario de siembra por ZIP.",
+    "fr": "Dessinez votre jardin vu de haut. Espacement, soleil et calendrier de plantation selon votre code ZIP.",
+    "zh": "从上往下画出你的菜园。按 ZIP 获取株距、日照和种植日历。",
+    "tl": "Iguhit ang hardin mula sa itaas. Agwat, araw at kalendaryo ng tanim ayon sa ZIP.",
+    "vi": "Vẽ khu vườn của bạn từ trên cao. Khoảng cách, nắng và lịch trồng theo ZIP.",
+    "ar": "ارسم حديقتك من الأعلى. المسافات بين النباتات والشمس وتقويم الزراعة حسب ZIP."
+   }
   }
  ]
 }
