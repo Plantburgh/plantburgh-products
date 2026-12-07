@@ -1,5 +1,15 @@
 {
-  "_readme": "Plantburgh Light Meter: what needs Pro and how much the free plan keeps. The app re-reads this file every 6 hours; no app update needed. Pro ids: noAds, dliLog, distance, csv (new ids arrive with app updates). Limits: spots, projects, placedPlants, reportsPerMonth, customLabels. A limit left out uses the app's built-in number. Backups are never limited. ads: Google AdMob for free users. admobLive true = on (no app update); false = our cards only.",
+  "_readme": "Plantburgh Light Meter: what needs Pro and how much the free plan keeps. The app re-reads this file every 6 hours; no app update needed. Pro ids: noAds, dliLog, distance, csv (new ids arrive with app updates). Limits: spots, projects, placedPlants, reportsPerMonth, customLabels. A limit left out uses the app's built-in number. Backups are never limited. ads: Google AdMob for free users. admobLive true = on (no app update); false = our cards only. update: the newest build per store (android = Play, ios = App Store). minBuild above an install's build = it must update; latestBuild above it = a soft 'new version' card once. 0 = nobody is asked.",
+  "update": {
+    "android": {
+      "minBuild": 0,
+      "latestBuild": 0
+    },
+    "ios": {
+      "minBuild": 0,
+      "latestBuild": 0
+    }
+  },
   "pro": [
     "noAds",
     "dliLog",
@@ -15,6 +25,7 @@
   },
   "ads": {
     "admobLive": true,
-    "admobBannerId": "ca-app-pub-2159010138127473/2169974435", "admobBannerIdIos": "ca-app-pub-2159010138127473/1322791034"
+    "admobBannerId": "ca-app-pub-2159010138127473/2169974435",
+    "admobBannerIdIos": "ca-app-pub-2159010138127473/1322791034"
   }
 }
