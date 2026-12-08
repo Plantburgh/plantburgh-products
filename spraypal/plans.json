@@ -1,0 +1,7 @@
+{
+  "_readme": "SprayPal update gate. minBuild above an install's build = it must update; latestBuild above it = a soft new-version card once. 0 = nobody is asked. android = Play, ios = App Store.",
+  "update": {
+    "android": { "minBuild": 0, "latestBuild": 0 },
+    "ios": { "minBuild": 0, "latestBuild": 0 }
+  }
+}
