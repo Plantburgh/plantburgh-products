@@ -1,259 +1,277 @@
 {
- "v": 2,
- "updated": "2026-12-08",
- "how": "Shared 'More from Plantburgh' list. Edit this file and push plantburgh-products main: every app that reads it shows the change on next open, no app release. Each app hides its own id. play/appStore/web: a null store means 'coming soon'. icon is relative to this file.",
- "apps": [
-  {
-   "id": "light-meter",
-   "name": "Light Meter",
-   "icon": "icons/light-meter.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.lightmeter",
-   "appStore": "https://apps.apple.com/app/id6842566962",
-   "web": null,
-   "site": "https://plantburghproducts.com/light-meter",
-   "line": {
-    "en": "Turns your phone into a light meter for houseplants.",
-    "es": "Convierte tu teléfono en un medidor de luz para plantas de interior.",
-    "fr": "Transforme votre téléphone en luxmètre pour plantes d’intérieur.",
-    "zh": "把手机变成室内植物的测光表。",
-    "tl": "Ginagawang light meter para sa halaman sa bahay ang iyong telepono.",
-    "vi": "Biến điện thoại thành máy đo ánh sáng cho cây trong nhà.",
-    "ar": "يحوّل هاتفك إلى مقياس ضوء لنباتات المنزل."
-   }
-  },
-  {
-   "id": "plant-id",
-   "name": "Plant ID",
-   "icon": "icons/plant-id.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburghproducts.plantid",
-   "appStore": "https://apps.apple.com/app/id6842478296",
-   "web": null,
-   "site": "https://plantburghproducts.com/plant-id",
-   "line": {
-    "en": "Point your phone at a plant and know what it is and how to care for it.",
-    "es": "Apunta tu teléfono a una planta y descubre cuál es y cómo cuidarla.",
-    "fr": "Pointez votre téléphone vers une plante pour savoir ce que c’est et comment en prendre soin.",
-    "zh": "用手机对准植物，就知道它是什么、怎么养护。",
-    "tl": "Itutok ang telepono sa halaman at malalaman mo kung ano ito at paano alagaan.",
-    "vi": "Hướng điện thoại vào cây để biết đó là cây gì và cách chăm sóc.",
-    "ar": "وجّه هاتفك نحو نبتة لتعرف ما هي وكيف تعتني بها."
-   }
-  },
-  {
-   "id": "milepal",
-   "name": "MilePal",
-   "icon": "icons/milepal.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.windshieldtime",
-   "appStore": null,
-   "web": null,
-   "site": "https://plantburghproducts.com/milepal",
-   "line": {
-    "en": "Logs your business miles as you drive, ready at tax time.",
-    "es": "Registra tus millas de trabajo mientras conduces, listas para los impuestos.",
-    "fr": "Enregistre vos trajets professionnels pendant que vous conduisez, prêts pour les impôts.",
-    "zh": "开车时自动记录工作里程，报税时直接可用。",
-    "tl": "Itinatala ang milya mo sa trabaho habang nagmamaneho, handa sa panahon ng buwis.",
-    "vi": "Ghi lại số dặm công việc khi bạn lái xe, sẵn sàng cho mùa thuế.",
-    "ar": "يسجّل أميال عملك أثناء القيادة، جاهزة وقت الضرائب."
-   }
-  },
-  {
-   "id": "giganize",
-   "name": "Giganize",
-   "icon": "icons/giganize.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.giganize",
-   "appStore": "https://apps.apple.com/app/id6842568897",
-   "web": null,
-   "site": "https://plantburghproducts.com/giganize",
-   "line": {
-    "en": "Post a gig, share one link and see who takes it.",
-    "es": "Publica un trabajo, comparte un enlace y mira quién lo toma.",
-    "fr": "Publiez une mission, partagez un lien et voyez qui la prend.",
-    "zh": "发布一份活，分享一个链接，看看谁来接。",
-    "tl": "Mag-post ng gig, ibahagi ang isang link at tingnan kung sino ang kukuha.",
-    "vi": "Đăng một việc, chia sẻ một đường link và xem ai nhận.",
-    "ar": "انشر مهمة وشارك رابطًا واحدًا وانظر من يأخذها."
-   }
-  },
-  {
-   "id": "goal-tracker",
-   "name": "GoalTracker",
-   "icon": "icons/goal-tracker.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.goaltracker",
-   "appStore": "https://apps.apple.com/app/id6842567731",
-   "web": null,
-   "site": "https://plantburghproducts.com/goal-tracker",
-   "line": {
-    "en": "Habits and goals that fill up like a bubble.",
-    "es": "Hábitos y metas que se llenan como una burbuja.",
-    "fr": "Des habitudes et des objectifs qui se remplissent comme une bulle.",
-    "zh": "习惯和目标像气泡一样慢慢填满。",
-    "tl": "Mga gawi at layunin na napupuno na parang bula.",
-    "vi": "Thói quen và mục tiêu đầy dần như một bong bóng.",
-    "ar": "عادات وأهداف تمتلئ مثل الفقاعة."
-   }
-  },
-  {
-   "id": "swimtime-pal",
-   "name": "Swimtime Pal",
-   "icon": "icons/swimtime-pal.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.swimtimepal",
-   "appStore": "https://apps.apple.com/app/id6842569265",
-   "web": null,
-   "site": "https://plantburghproducts.com/swimtime-pal",
-   "line": {
-    "en": "Swim workouts built for your level and pool, with a pool-deck timer.",
-    "es": "Entrenamientos de natación para tu nivel y tu piscina, con cronómetro.",
-    "fr": "Des séances de natation adaptées à votre niveau et à votre bassin, avec chrono.",
-    "zh": "按你的水平和泳池定制的游泳训练，附池边计时器。",
-    "tl": "Mga swim workout para sa antas mo at sa pool mo, may timer sa gilid ng pool.",
-    "vi": "Bài tập bơi theo trình độ và hồ bơi của bạn, kèm đồng hồ bấm giờ bên hồ.",
-    "ar": "تمارين سباحة على قدر مستواك ومسبحك، مع مؤقت على حافة المسبح."
-   }
-  },
-  {
-   "id": "flipline",
-   "name": "Flipline",
-   "icon": "icons/flipline.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.flipline",
-   "appStore": "https://apps.apple.com/app/id6842567934",
-   "web": null,
-   "site": "https://plantburghproducts.com/flipline",
-   "line": {
-    "en": "Scan a flea market table, see what each item is worth, and know what to pay.",
-    "es": "Escanea una mesa del mercado de pulgas, ve qué vale cada artículo y qué pagar.",
-    "fr": "Scannez une table de brocante, voyez ce que vaut chaque objet et sachez combien payer.",
-    "zh": "扫一下跳蚤市场的摊位，看每件东西值多少，知道该出多少钱。",
-    "tl": "I-scan ang mesa sa flea market: halaga ng bawat item at magkano ang ibabayad.",
-    "vi": "Quét bàn hàng ở chợ trời, biết từng món đáng giá bao nhiêu và nên trả bao nhiêu.",
-    "ar": "امسح طاولة في سوق السلع المستعملة، واعرف قيمة كل غرض وكم تدفع."
-   }
-  },
-  {
-   "id": "price-rewind",
-   "name": "Price Rewind",
-   "icon": "icons/price-rewind.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.pricerewind",
-   "appStore": null,
-   "web": null,
-   "site": "https://plantburghproducts.com/price-rewind",
-   "line": {
-    "en": "Snap anything old and see what it cost back then, in today's money.",
-    "es": "Toma una foto de algo antiguo y mira cuánto costaba entonces, en dinero de hoy.",
-    "fr": "Photographiez un objet ancien et voyez ce qu’il coûtait à l’époque, en argent d’aujourd’hui.",
-    "zh": "拍下任何老物件，看看它当年卖多少钱，折合成今天的钱是多少。",
-    "tl": "Kunan ng litrato ang anumang luma at alamin ang presyo nito noon, sa pera ngayon.",
-    "vi": "Chụp bất kỳ món đồ cũ nào và xem hồi đó nó giá bao nhiêu, tính theo tiền ngày nay.",
-    "ar": "صوّر أي شيء قديم واعرف كم كان سعره آنذاك، بأموال اليوم."
-   }
-  },
-  {
-   "id": "duesy",
-   "name": "Duesy",
-   "icon": "icons/duesy.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.duesy",
-   "appStore": null,
-   "web": null,
-   "site": "https://plantburghproducts.com/duesy",
-   "line": {
-    "en": "Never forget who owes you. Private IOU and debt tracker, no account needed.",
-    "es": "Nunca olvides quién te debe. Libreta privada de deudas, sin cuentas.",
-    "fr": "N’oubliez plus jamais qui vous doit. Carnet de dettes privé, sans compte.",
-    "zh": "再也不忘谁欠你钱。私密的借条和欠款记录，无需注册账号。",
-    "tl": "Huwag nang kalimutan kung sino ang may utang sa iyo. Pribado, walang account.",
-    "vi": "Không bao giờ quên ai nợ bạn. Sổ ghi nợ riêng tư, không cần tài khoản.",
-    "ar": "لا تنسَ أبدًا من يدين لك. سجل خاص للديون والسلف، بلا حساب."
-   }
-  },
-  {
-   "id": "tourlog",
-   "name": "TourLog",
-   "icon": "icons/tourlog.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.tourlog",
-   "appStore": "https://apps.apple.com/app/id6842566116",
-   "web": null,
-   "site": "https://plantburghproducts.com/tourlog",
-   "line": {
-    "en": "Record client walkthroughs and get a transcript with who said what, on your phone.",
-    "es": "Graba los recorridos con clientes y obtén la transcripción con quién dijo qué, en tu teléfono.",
-    "fr": "Enregistrez les visites clients et obtenez la transcription avec qui a dit quoi, sur votre téléphone.",
-    "zh": "录下带客户看现场的过程，在手机上得到标明谁说了什么的文字记录。",
-    "tl": "I-record ang walkthrough kasama ang kliyente at kunin ang transcript kung sino ang nagsabi ng ano, sa telepono mo.",
-    "vi": "Ghi âm buổi đi khảo sát cùng khách và nhận bản chép lời ghi rõ ai nói gì, ngay trên điện thoại.",
-    "ar": "سجّل جولات المعاينة مع العملاء واحصل على نص مكتوب يبيّن من قال ماذا، على هاتفك."
-   }
-  },
-  {
-   "id": "replicost",
-   "name": "Replicost",
-   "icon": "icons/replicost.png",
-   "play": "https://play.google.com/store/apps/details?id=com.replicost.replicost",
-   "appStore": "https://apps.apple.com/app/id6842568361",
-   "web": null,
-   "site": "https://plantburghproducts.com/replicost",
-   "line": {
-    "en": "Price a job from sourced material and labor costs before you quote it.",
-    "es": "Calcula el precio de un trabajo con costos reales de materiales y mano de obra antes de cotizar.",
-    "fr": "Chiffrez un chantier à partir de coûts de matériaux et de main-d’œuvre sourcés avant de faire votre devis.",
-    "zh": "报价之前，用有来源的材料和人工成本为一项工作定价。",
-    "tl": "Presyuhan ang trabaho mula sa may-pinagkunang gastos sa materyales at paggawa bago ka mag-quote.",
-    "vi": "Định giá một công việc từ chi phí vật liệu và nhân công có nguồn rõ ràng trước khi báo giá.",
-    "ar": "سعّر العمل من تكاليف مواد وعمالة موثّقة المصدر قبل أن تقدّم عرضك."
-   }
-  },
-  {
-   "id": "layover-logic",
-   "name": "Layover Logic",
-   "icon": "icons/layover-logic.png",
-   "play": null,
-   "appStore": null,
-   "web": "https://layoverlogic.com.pl/",
-   "site": "https://plantburghproducts.com/layover-logic",
-   "line": {
-    "en": "How much night you really have on a layover, and what is near the hotel.",
-    "es": "Cuánta noche tienes de verdad en una pernocta y qué hay cerca del hotel.",
-    "fr": "Combien de nuit il vous reste vraiment en escale, et ce qu’il y a près de l’hôtel.",
-    "zh": "过夜时你真正能睡多久，以及酒店附近有什么。",
-    "tl": "Gaano kahaba talaga ang gabi mo sa layover, at ano ang malapit sa hotel.",
-    "vi": "Bạn thực sự còn bao nhiêu thời gian nghỉ đêm khi quá cảnh, và gần khách sạn có gì.",
-    "ar": "كم تبقّى لك فعلًا من الليل في التوقف، وما القريب من الفندق."
-   }
-  },
-  {
-   "id": "groundplan",
-   "name": "Groundplan",
-   "icon": "icons/groundplan.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.groundplan",
-   "appStore": "https://apps.apple.com/app/id6843753354",
-   "web": null,
-   "site": "https://plantburghproducts.com/groundplan",
-   "line": {
-    "en": "Draw your garden from above. Plant spacing, sun and a planting calendar by ZIP.",
-    "es": "Dibuja tu jardín desde arriba. Distancias, sol y calendario de siembra por ZIP.",
-    "fr": "Dessinez votre jardin vu de haut. Espacement, soleil et calendrier de plantation selon votre code ZIP.",
-    "zh": "从上往下画出你的菜园。按 ZIP 获取株距、日照和种植日历。",
-    "tl": "Iguhit ang hardin mula sa itaas. Agwat, araw at kalendaryo ng tanim ayon sa ZIP.",
-    "vi": "Vẽ khu vườn của bạn từ trên cao. Khoảng cách, nắng và lịch trồng theo ZIP.",
-    "ar": "ارسم حديقتك من الأعلى. المسافات بين النباتات والشمس وتقويم الزراعة حسب ZIP."
-   }
-  },
-  {
-   "id": "club-cardz",
-   "name": "Club Cardz",
-   "icon": "icons/clubcardz.png",
-   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.clubcardz",
-   "appStore": null,
-   "web": null,
-   "site": "https://plantburghproducts.com/club-cardz",
-   "line": {
-    "en": "A card roguelike: play hands, hire wild Jokers, beat the boss. Offline, no ads.",
-    "es": "Un roguelike de cartas: juega manos, contrata Jokers locos y vence al jefe. Sin conexión y sin anuncios.",
-    "fr": "Un roguelike de cartes : jouez des mains, recrutez des Jokers fous, battez le boss. Hors ligne, sans pub.",
-    "zh": "卡牌肉鸽游戏：打出手牌，招募疯狂小丑，击败首领。离线可玩，无广告。",
-    "tl": "Card roguelike: maglaro ng mga kamay, kumuha ng mga ligaw na Joker, talunin ang boss. Offline, walang ads.",
-    "vi": "Game roguelike thẻ bài: đánh bài, thuê Joker kỳ quặc, hạ trùm. Chơi ngoại tuyến, không quảng cáo.",
-    "ar": "لعبة ورق روغلايك: العب الأيدي، ووظّف جوكرات جامحة، واهزم الزعيم. بلا إنترنت وبلا إعلانات."
-   }
-  }
- ]
+  "v": 2,
+  "updated": "2026-12-08",
+  "how": "Shared 'More from Plantburgh' list. Edit this file and push plantburgh-products main: every app that reads it shows the change on next open, no app release. Each app hides its own id. play/appStore/web: a null store means 'coming soon'. icon is relative to this file.",
+  "apps": [
+    {
+      "id": "light-meter",
+      "name": "Light Meter",
+      "icon": "icons/light-meter.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.lightmeter",
+      "appStore": "https://apps.apple.com/app/id6842566962",
+      "web": null,
+      "site": "https://plantburghproducts.com/light-meter",
+      "line": {
+        "en": "Turns your phone into a light meter for houseplants.",
+        "es": "Convierte tu teléfono en un medidor de luz para plantas de interior.",
+        "fr": "Transforme votre téléphone en luxmètre pour plantes d’intérieur.",
+        "zh": "把手机变成室内植物的测光表。",
+        "tl": "Ginagawang light meter para sa halaman sa bahay ang iyong telepono.",
+        "vi": "Biến điện thoại thành máy đo ánh sáng cho cây trong nhà.",
+        "ar": "يحوّل هاتفك إلى مقياس ضوء لنباتات المنزل."
+      }
+    },
+    {
+      "id": "plant-id",
+      "name": "Plant ID",
+      "icon": "icons/plant-id.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburghproducts.plantid",
+      "appStore": "https://apps.apple.com/app/id6842478296",
+      "web": null,
+      "site": "https://plantburghproducts.com/plant-id",
+      "line": {
+        "en": "Point your phone at a plant and know what it is and how to care for it.",
+        "es": "Apunta tu teléfono a una planta y descubre cuál es y cómo cuidarla.",
+        "fr": "Pointez votre téléphone vers une plante pour savoir ce que c’est et comment en prendre soin.",
+        "zh": "用手机对准植物，就知道它是什么、怎么养护。",
+        "tl": "Itutok ang telepono sa halaman at malalaman mo kung ano ito at paano alagaan.",
+        "vi": "Hướng điện thoại vào cây để biết đó là cây gì và cách chăm sóc.",
+        "ar": "وجّه هاتفك نحو نبتة لتعرف ما هي وكيف تعتني بها."
+      }
+    },
+    {
+      "id": "milepal",
+      "name": "MilePal",
+      "icon": "icons/milepal.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.windshieldtime",
+      "appStore": null,
+      "web": null,
+      "site": "https://plantburghproducts.com/milepal",
+      "line": {
+        "en": "Logs your business miles as you drive, ready at tax time.",
+        "es": "Registra tus millas de trabajo mientras conduces, listas para los impuestos.",
+        "fr": "Enregistre vos trajets professionnels pendant que vous conduisez, prêts pour les impôts.",
+        "zh": "开车时自动记录工作里程，报税时直接可用。",
+        "tl": "Itinatala ang milya mo sa trabaho habang nagmamaneho, handa sa panahon ng buwis.",
+        "vi": "Ghi lại số dặm công việc khi bạn lái xe, sẵn sàng cho mùa thuế.",
+        "ar": "يسجّل أميال عملك أثناء القيادة، جاهزة وقت الضرائب."
+      }
+    },
+    {
+      "id": "giganize",
+      "name": "Giganize",
+      "icon": "icons/giganize.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.giganize",
+      "appStore": "https://apps.apple.com/app/id6842568897",
+      "web": null,
+      "site": "https://plantburghproducts.com/giganize",
+      "line": {
+        "en": "Post a gig, share one link and see who takes it.",
+        "es": "Publica un trabajo, comparte un enlace y mira quién lo toma.",
+        "fr": "Publiez une mission, partagez un lien et voyez qui la prend.",
+        "zh": "发布一份活，分享一个链接，看看谁来接。",
+        "tl": "Mag-post ng gig, ibahagi ang isang link at tingnan kung sino ang kukuha.",
+        "vi": "Đăng một việc, chia sẻ một đường link và xem ai nhận.",
+        "ar": "انشر مهمة وشارك رابطًا واحدًا وانظر من يأخذها."
+      }
+    },
+    {
+      "id": "goal-tracker",
+      "name": "GoalTracker",
+      "icon": "icons/goal-tracker.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.goaltracker",
+      "appStore": "https://apps.apple.com/app/id6842567731",
+      "web": null,
+      "site": "https://plantburghproducts.com/goal-tracker",
+      "line": {
+        "en": "Habits and goals that fill up like a bubble.",
+        "es": "Hábitos y metas que se llenan como una burbuja.",
+        "fr": "Des habitudes et des objectifs qui se remplissent comme une bulle.",
+        "zh": "习惯和目标像气泡一样慢慢填满。",
+        "tl": "Mga gawi at layunin na napupuno na parang bula.",
+        "vi": "Thói quen và mục tiêu đầy dần như một bong bóng.",
+        "ar": "عادات وأهداف تمتلئ مثل الفقاعة."
+      }
+    },
+    {
+      "id": "swimtime-pal",
+      "name": "Swimtime Pal",
+      "icon": "icons/swimtime-pal.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.swimtimepal",
+      "appStore": "https://apps.apple.com/app/id6842569265",
+      "web": null,
+      "site": "https://plantburghproducts.com/swimtime-pal",
+      "line": {
+        "en": "Swim workouts built for your level and pool, with a pool-deck timer.",
+        "es": "Entrenamientos de natación para tu nivel y tu piscina, con cronómetro.",
+        "fr": "Des séances de natation adaptées à votre niveau et à votre bassin, avec chrono.",
+        "zh": "按你的水平和泳池定制的游泳训练，附池边计时器。",
+        "tl": "Mga swim workout para sa antas mo at sa pool mo, may timer sa gilid ng pool.",
+        "vi": "Bài tập bơi theo trình độ và hồ bơi của bạn, kèm đồng hồ bấm giờ bên hồ.",
+        "ar": "تمارين سباحة على قدر مستواك ومسبحك، مع مؤقت على حافة المسبح."
+      }
+    },
+    {
+      "id": "flipline",
+      "name": "Flipline",
+      "icon": "icons/flipline.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.flipline",
+      "appStore": "https://apps.apple.com/app/id6842567934",
+      "web": null,
+      "site": "https://plantburghproducts.com/flipline",
+      "line": {
+        "en": "Scan a flea market table, see what each item is worth, and know what to pay.",
+        "es": "Escanea una mesa del mercado de pulgas, ve qué vale cada artículo y qué pagar.",
+        "fr": "Scannez une table de brocante, voyez ce que vaut chaque objet et sachez combien payer.",
+        "zh": "扫一下跳蚤市场的摊位，看每件东西值多少，知道该出多少钱。",
+        "tl": "I-scan ang mesa sa flea market: halaga ng bawat item at magkano ang ibabayad.",
+        "vi": "Quét bàn hàng ở chợ trời, biết từng món đáng giá bao nhiêu và nên trả bao nhiêu.",
+        "ar": "امسح طاولة في سوق السلع المستعملة، واعرف قيمة كل غرض وكم تدفع."
+      }
+    },
+    {
+      "id": "price-rewind",
+      "name": "Price Rewind",
+      "icon": "icons/price-rewind.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.pricerewind",
+      "appStore": null,
+      "web": null,
+      "site": "https://plantburghproducts.com/price-rewind",
+      "line": {
+        "en": "Snap anything old and see what it cost back then, in today's money.",
+        "es": "Toma una foto de algo antiguo y mira cuánto costaba entonces, en dinero de hoy.",
+        "fr": "Photographiez un objet ancien et voyez ce qu’il coûtait à l’époque, en argent d’aujourd’hui.",
+        "zh": "拍下任何老物件，看看它当年卖多少钱，折合成今天的钱是多少。",
+        "tl": "Kunan ng litrato ang anumang luma at alamin ang presyo nito noon, sa pera ngayon.",
+        "vi": "Chụp bất kỳ món đồ cũ nào và xem hồi đó nó giá bao nhiêu, tính theo tiền ngày nay.",
+        "ar": "صوّر أي شيء قديم واعرف كم كان سعره آنذاك، بأموال اليوم."
+      }
+    },
+    {
+      "id": "duesy",
+      "name": "Duesy",
+      "icon": "icons/duesy.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.duesy",
+      "appStore": null,
+      "web": null,
+      "site": "https://plantburghproducts.com/duesy",
+      "line": {
+        "en": "Never forget who owes you. Private IOU and debt tracker, no account needed.",
+        "es": "Nunca olvides quién te debe. Libreta privada de deudas, sin cuentas.",
+        "fr": "N’oubliez plus jamais qui vous doit. Carnet de dettes privé, sans compte.",
+        "zh": "再也不忘谁欠你钱。私密的借条和欠款记录，无需注册账号。",
+        "tl": "Huwag nang kalimutan kung sino ang may utang sa iyo. Pribado, walang account.",
+        "vi": "Không bao giờ quên ai nợ bạn. Sổ ghi nợ riêng tư, không cần tài khoản.",
+        "ar": "لا تنسَ أبدًا من يدين لك. سجل خاص للديون والسلف، بلا حساب."
+      }
+    },
+    {
+      "id": "tourlog",
+      "name": "TourLog",
+      "icon": "icons/tourlog.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.tourlog",
+      "appStore": "https://apps.apple.com/app/id6842566116",
+      "web": null,
+      "site": "https://plantburghproducts.com/tourlog",
+      "line": {
+        "en": "Record client walkthroughs and get a transcript with who said what, on your phone.",
+        "es": "Graba los recorridos con clientes y obtén la transcripción con quién dijo qué, en tu teléfono.",
+        "fr": "Enregistrez les visites clients et obtenez la transcription avec qui a dit quoi, sur votre téléphone.",
+        "zh": "录下带客户看现场的过程，在手机上得到标明谁说了什么的文字记录。",
+        "tl": "I-record ang walkthrough kasama ang kliyente at kunin ang transcript kung sino ang nagsabi ng ano, sa telepono mo.",
+        "vi": "Ghi âm buổi đi khảo sát cùng khách và nhận bản chép lời ghi rõ ai nói gì, ngay trên điện thoại.",
+        "ar": "سجّل جولات المعاينة مع العملاء واحصل على نص مكتوب يبيّن من قال ماذا، على هاتفك."
+      }
+    },
+    {
+      "id": "replicost",
+      "name": "Replicost",
+      "icon": "icons/replicost.png",
+      "play": "https://play.google.com/store/apps/details?id=com.replicost.replicost",
+      "appStore": "https://apps.apple.com/app/id6842568361",
+      "web": null,
+      "site": "https://plantburghproducts.com/replicost",
+      "line": {
+        "en": "Price a job from sourced material and labor costs before you quote it.",
+        "es": "Calcula el precio de un trabajo con costos reales de materiales y mano de obra antes de cotizar.",
+        "fr": "Chiffrez un chantier à partir de coûts de matériaux et de main-d’œuvre sourcés avant de faire votre devis.",
+        "zh": "报价之前，用有来源的材料和人工成本为一项工作定价。",
+        "tl": "Presyuhan ang trabaho mula sa may-pinagkunang gastos sa materyales at paggawa bago ka mag-quote.",
+        "vi": "Định giá một công việc từ chi phí vật liệu và nhân công có nguồn rõ ràng trước khi báo giá.",
+        "ar": "سعّر العمل من تكاليف مواد وعمالة موثّقة المصدر قبل أن تقدّم عرضك."
+      }
+    },
+    {
+      "id": "layover-logic",
+      "name": "Layover Logic",
+      "icon": "icons/layover-logic.png",
+      "play": null,
+      "appStore": null,
+      "web": "https://layoverlogic.com.pl/",
+      "site": "https://plantburghproducts.com/layover-logic",
+      "line": {
+        "en": "How much night you really have on a layover, and what is near the hotel.",
+        "es": "Cuánta noche tienes de verdad en una pernocta y qué hay cerca del hotel.",
+        "fr": "Combien de nuit il vous reste vraiment en escale, et ce qu’il y a près de l’hôtel.",
+        "zh": "过夜时你真正能睡多久，以及酒店附近有什么。",
+        "tl": "Gaano kahaba talaga ang gabi mo sa layover, at ano ang malapit sa hotel.",
+        "vi": "Bạn thực sự còn bao nhiêu thời gian nghỉ đêm khi quá cảnh, và gần khách sạn có gì.",
+        "ar": "كم تبقّى لك فعلًا من الليل في التوقف، وما القريب من الفندق."
+      }
+    },
+    {
+      "id": "groundplan",
+      "name": "Groundplan",
+      "icon": "icons/groundplan.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.groundplan",
+      "appStore": "https://apps.apple.com/app/id6843753354",
+      "web": null,
+      "site": "https://plantburghproducts.com/groundplan",
+      "line": {
+        "en": "Draw your garden from above. Plant spacing, sun and a planting calendar by ZIP.",
+        "es": "Dibuja tu jardín desde arriba. Distancias, sol y calendario de siembra por ZIP.",
+        "fr": "Dessinez votre jardin vu de haut. Espacement, soleil et calendrier de plantation selon votre code ZIP.",
+        "zh": "从上往下画出你的菜园。按 ZIP 获取株距、日照和种植日历。",
+        "tl": "Iguhit ang hardin mula sa itaas. Agwat, araw at kalendaryo ng tanim ayon sa ZIP.",
+        "vi": "Vẽ khu vườn của bạn từ trên cao. Khoảng cách, nắng và lịch trồng theo ZIP.",
+        "ar": "ارسم حديقتك من الأعلى. المسافات بين النباتات والشمس وتقويم الزراعة حسب ZIP."
+      }
+    },
+    {
+      "id": "club-cardz",
+      "name": "Club Cardz",
+      "icon": "icons/clubcardz.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.clubcardz",
+      "appStore": null,
+      "web": null,
+      "site": "https://plantburghproducts.com/club-cardz",
+      "line": {
+        "en": "A card roguelike: play hands, hire wild Jokers, beat the boss. Offline, no ads.",
+        "es": "Un roguelike de cartas: juega manos, contrata Jokers locos y vence al jefe. Sin conexión y sin anuncios.",
+        "fr": "Un roguelike de cartes : jouez des mains, recrutez des Jokers fous, battez le boss. Hors ligne, sans pub.",
+        "zh": "卡牌肉鸽游戏：打出手牌，招募疯狂小丑，击败首领。离线可玩，无广告。",
+        "tl": "Card roguelike: maglaro ng mga kamay, kumuha ng mga ligaw na Joker, talunin ang boss. Offline, walang ads.",
+        "vi": "Game roguelike thẻ bài: đánh bài, thuê Joker kỳ quặc, hạ trùm. Chơi ngoại tuyến, không quảng cáo.",
+        "ar": "لعبة ورق روغلايك: العب الأيدي، ووظّف جوكرات جامحة، واهزم الزعيم. بلا إنترنت وبلا إعلانات."
+      }
+    },
+    {
+      "id": "spraypal",
+      "name": "SprayPal",
+      "icon": "icons/spraypal.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.spraypal",
+      "appStore": null,
+      "web": null,
+      "site": "https://plantburghproducts.com/spraypal",
+      "line": {
+        "en": "Pesticide records for licensed applicators. Log a job in about a minute, checked against the label.",
+        "es": "Registros de pesticidas para aplicadores con licencia. Registre un trabajo en un minuto, revisado contra la etiqueta.",
+        "fr": "Registres de pesticides pour applicateurs agréés. Notez une intervention en une minute, vérifiée selon l'étiquette.",
+        "zh": "为持证施药人员准备的农药记录。一分钟记下一次施药，并按标签核对。",
+        "tl": "Rekord ng pestisidyo para sa may lisensyang aplikador. Itala ang trabaho sa isang minuto, sinuri ayon sa label.",
+        "vi": "Hồ sơ thuốc trừ sâu cho người phun có giấy phép. Ghi một việc trong khoảng một phút, đối chiếu với nhãn.",
+        "ar": "سجلات المبيدات للمطبقين المرخّصين. سجّل العمل في دقيقة تقريبًا مع مراجعته وفق الملصق."
+      }
+    }
+  ]
 }
