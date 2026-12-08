@@ -236,6 +236,24 @@
     "vi": "Vẽ khu vườn của bạn từ trên cao. Khoảng cách, nắng và lịch trồng theo ZIP.",
     "ar": "ارسم حديقتك من الأعلى. المسافات بين النباتات والشمس وتقويم الزراعة حسب ZIP."
    }
+  },
+  {
+   "id": "club-cardz",
+   "name": "Club Cardz",
+   "icon": "icons/clubcardz.png",
+   "play": "https://play.google.com/store/apps/details?id=com.plantburgh.clubcardz",
+   "appStore": null,
+   "web": null,
+   "site": "https://plantburghproducts.com/club-cardz",
+   "line": {
+    "en": "A card roguelike: play hands, hire wild Jokers, beat the boss. Offline, no ads.",
+    "es": "Un roguelike de cartas: juega manos, contrata Jokers locos y vence al jefe. Sin conexión y sin anuncios.",
+    "fr": "Un roguelike de cartes : jouez des mains, recrutez des Jokers fous, battez le boss. Hors ligne, sans pub.",
+    "zh": "卡牌肉鸽游戏：打出手牌，招募疯狂小丑，击败首领。离线可玩，无广告。",
+    "tl": "Card roguelike: maglaro ng mga kamay, kumuha ng mga ligaw na Joker, talunin ang boss. Offline, walang ads.",
+    "vi": "Game roguelike thẻ bài: đánh bài, thuê Joker kỳ quặc, hạ trùm. Chơi ngoại tuyến, không quảng cáo.",
+    "ar": "لعبة ورق روغلايك: العب الأيدي، ووظّف جوكرات جامحة، واهزم الزعيم. بلا إنترنت وبلا إعلانات."
+   }
   }
  ]
 }
