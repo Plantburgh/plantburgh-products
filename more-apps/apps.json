@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "how": "Shared 'More from Plantburgh' list. Edit this file and push plantburgh-products main: every app that reads it shows the change on next open, no app release. Each app hides its own id. play/appStore/web: a null store means 'coming soon'. icon is relative to this file.",
  "apps": [
   {
@@ -224,7 +224,7 @@
    "name": "Groundplan",
    "icon": "icons/groundplan.png",
    "play": "https://play.google.com/store/apps/details?id=com.plantburgh.groundplan",
-   "appStore": null,
+   "appStore": "https://apps.apple.com/app/id6843753354",
    "web": null,
    "site": "https://plantburghproducts.com/groundplan",
    "line": {
