@@ -3,11 +3,11 @@
   "update": {
     "android": {
       "minBuild": 0,
-      "latestBuild": 0
+      "latestBuild": 11
     },
     "ios": {
       "minBuild": 0,
-      "latestBuild": 0
+      "latestBuild": 12
     }
   },
   "pro": [

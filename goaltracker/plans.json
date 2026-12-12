@@ -1,6 +1,6 @@
 {
   "update": {
-    "android": { "minBuild": 0, "latestBuild": 0 },
-    "ios": { "minBuild": 0, "latestBuild": 0 }
+    "android": { "minBuild": 0, "latestBuild": 9 },
+    "ios": { "minBuild": 0, "latestBuild": 9 }
   }
 }
