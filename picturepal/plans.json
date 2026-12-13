@@ -1,0 +1,7 @@
+{
+  "_readme": "Picture Pal update gate. minBuild above an install's build = it must update; latestBuild above it = a soft new-version card once. 0 = nobody is asked. android = Play, ios = App Store. Raise latestBuild only after a build is live in that store.",
+  "update": {
+    "android": { "minBuild": 0, "latestBuild": 0 },
+    "ios": { "minBuild": 0, "latestBuild": 0 }
+  }
+}
