@@ -280,7 +280,7 @@
       "play": "https://play.google.com/store/apps/details?id=com.plantburgh.picturepal",
       "appStore": null,
       "web": null,
-      "site": null,
+      "site": "https://plantburghproducts.com/picture-pal",
       "line": {
         "en": "Line up the same photo again and again, then compare before and after.",
         "es": "Repite la misma foto una y otra vez, y compara el antes y el después.",
