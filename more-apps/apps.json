@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "how": "Shared 'More from Plantburgh' list. Edit this file and push plantburgh-products main: every app that reads it shows the change on next open, no app release. Each app hides its own id. play/appStore/web: a null store means 'coming soon'. icon is relative to this file.",
   "apps": [
     {
@@ -271,6 +271,24 @@
         "tl": "Rekord ng pestisidyo para sa may lisensyang aplikador. Itala ang trabaho sa isang minuto, sinuri ayon sa label.",
         "vi": "Hồ sơ thuốc trừ sâu cho người phun có giấy phép. Ghi một việc trong khoảng một phút, đối chiếu với nhãn.",
         "ar": "سجلات المبيدات للمطبقين المرخّصين. سجّل العمل في دقيقة تقريبًا مع مراجعته وفق الملصق."
+      }
+    },
+    {
+      "id": "picture-pal",
+      "name": "Picture Pal",
+      "icon": "icons/picturepal.png",
+      "play": "https://play.google.com/store/apps/details?id=com.plantburgh.picturepal",
+      "appStore": null,
+      "web": null,
+      "site": null,
+      "line": {
+        "en": "Line up the same photo again and again, then compare before and after.",
+        "es": "Repite la misma foto una y otra vez, y compara el antes y el después.",
+        "fr": "Reprenez la même photo encore et encore, puis comparez l'avant et l'après.",
+        "zh": "一次又一次拍出同一角度的照片，再对比前后变化。",
+        "tl": "Kunan ulit ang parehong larawan, tapos ikumpara ang before at after.",
+        "vi": "Chụp lại đúng góc ảnh cũ nhiều lần, rồi so sánh trước và sau.",
+        "ar": "التقط الصورة نفسها مرة بعد مرة، ثم قارن بين قبل وبعد."
       }
     }
   ]
