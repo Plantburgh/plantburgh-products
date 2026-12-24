@@ -36,11 +36,11 @@
   "update": {
     "android": {
       "minBuild": 0,
-      "latestBuild": 25
+      "latestBuild": 26
     },
     "ios": {
       "minBuild": 0,
-      "latestBuild": 25
+      "latestBuild": 26
     }
   }
 }
