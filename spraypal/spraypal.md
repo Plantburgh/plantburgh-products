@@ -4,7 +4,7 @@ SprayPal is the record book app for licensed pesticide applicators, made by Plan
 
 - Web page: https://plantburghproducts.com/spraypal
 - Platform: Android (coming to Google Play); iPhone version on the way
-- Price: Free, or Pro at $4.99 a month with a 14-day free trial
+- Price: Free, or Pro at $9.99 a month with a 14-day free trial
 - Contact: contact@plantburgh.com
 
 ## What SprayPal does
@@ -19,7 +19,7 @@ SprayPal is the record book app for licensed pesticide applicators, made by Plan
 ## Plans
 
 - **Free:** one trade, 12 records a year (record 13 still saves), with ads.
-- **Pro:** $4.99 a month with 14 days free. Every trade pack as each one ships (interior plantscapes today; lawn, structural and more are coming), technicians, tank mixes, emailed customer copies, unlimited practice tests, no ads.
+- **Pro:** $9.99 a month with 14 days free. Every trade pack as each one ships (interior plantscapes today; lawn, structural and more are coming), technicians, tank mixes, emailed customer copies, unlimited practice tests, no ads.
 - Saving, viewing and exporting records, and the label check, are never locked.
 
 ## Your data
@@ -44,7 +44,7 @@ For 24 hours you can correct a record, and SprayPal keeps the original. After th
 On your phone and, if you connect it, in a SprayPal folder in your own Google Drive. Not on our servers. You can export the year as PDF or CSV anytime, even after you cancel.
 
 ### Is SprayPal free?
-Yes. Free covers one trade and 12 records a year (record 13 still saves), with ads. Pro is $4.99 a month with a 14-day free trial. Saving, viewing and exporting records and the label check are never locked.
+Yes. Free covers one trade and 12 records a year (record 13 still saves), with ads. Pro is $9.99 a month with a 14-day free trial. Saving, viewing and exporting records and the label check are never locked.
 
 ### Is SprayPal on iPhone?
 Not yet. SprayPal is coming to Android first, and an iPhone version is on the way.
