@@ -1,7 +1,7 @@
 {
   "_note": "Replicost plan file. Publish at plantburgh.github.io/plantburgh-products/replicost/plans.json. Changes here reach every phone within 12 hours, no app update. Prices are NOT here: they come from Google Play.",
   "trialDays": 0,
-  "yearlyOn": false,
+  "yearlyOn": true,
   "pro": [
     "lineItemExport",
     "quoteCheck",
