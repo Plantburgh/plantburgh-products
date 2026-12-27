@@ -18,7 +18,7 @@
     "quoteChecksPerMonth": 4
   },
   "ads": {
-    "admobLive": false
+    "admobLive": true
   },
   "update": {
     "android": {
