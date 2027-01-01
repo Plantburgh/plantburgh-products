@@ -25,7 +25,7 @@
 
 <main class="doc">
   <h1>Flipline Privacy Policy</h1>
-  <p class="effective">Effective 2026-07-26 · revised 2026-12-07</p>
+  <p class="effective">Effective 2026-07-26 · revised 2027-01-01</p>
 
   <p>Flipline is an offline-first reselling companion. This policy is short
   because the app is built not to collect your data.</p>
@@ -197,6 +197,17 @@
         web), the same way.</li>
       </ul>
     </li>
+    <li><strong>eBay prices through our server</strong> (the Play Store
+    version, when eBay price lookups are switched on): your search words or
+    the item number go to a server we run, which asks eBay with our own eBay
+    keys and sends back the answer. With each request the app sends a random
+    id made on your phone for this install (it only counts the day's lookups
+    and says nothing about you) and a token from Google's Firebase App Check,
+    which uses Google Play Integrity to confirm the request comes from the
+    real Flipline app. The server keeps eBay's answers for under six hours. To
+    cap daily use it keeps counters for three days, filed under that install
+    id and a one-way code made from your network address; your searches are
+    not stored with them.</li>
     <li><strong>Posting a listing to eBay</strong> (optional, Pro, one tap per
     item, using your own eBay developer keys and eBay sign-in): the title,
     description, price and photos you chose go to eBay. eBay hosts the photos
@@ -210,7 +221,9 @@
     share them.</li>
   </ul>
   <p>Each third-party service processes those requests under its own privacy
-  policy. Flipline adds no identifiers of its own to any request.</p>
+  policy. Apart from the
+  random install id for eBay prices, Flipline adds no identifiers of its own to
+  any request.</p>
   <p><strong>Public files the app downloads.</strong> To stay current without
   an update, the app downloads these public files. The requests carry nothing
   about you; like any website, the host sees your IP address.</p>
@@ -282,9 +295,10 @@
   sponsored offers.</p>
 
   <h2>Data retention and deletion</h2>
-  <p>We keep nothing about you. The only thing on our servers is the daily
-  count for Flipline's assistant tools described above: a one-way code of an
-  IP address and a number, deleted automatically after 3 days. Data the ads SDK
+  <p>We keep no account or profile of you. The only things on our servers are
+  the daily counts described above, for Flipline's assistant tools and for
+  eBay prices: a one-way code of an IP address, the random install id for eBay
+  prices, and a number, deleted automatically after 3 days. Data the ads SDK
   sent to Google is Google's; see its privacy policy. To erase all app data,
   use <strong>More › Account &amp; settings › Erase all data</strong> in the
   app, or delete the app. Remove any Flipline widgets from your home screen
@@ -314,7 +328,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Plantburgh Products LLC · Pittsburgh, PA</span>
+    <span>© 2026–2027 Plantburgh Products LLC · Pittsburgh, PA</span>
     <span>
       <a href="privacy.html">Privacy</a> &nbsp;·&nbsp;
       <a href="terms.html">Terms</a> &nbsp;·&nbsp;
